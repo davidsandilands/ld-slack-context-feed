@@ -1,0 +1,18 @@
+{
+  "name": "ld-slack-context-feed",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Slack /lookup slash command that mocks a customer lookup and registers the resulting contexts in LaunchDarkly so they're verifiable in the Contexts dashboard before targeting.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@launchdarkly/node-server-sdk": "^9.0.0",
+    "@slack/bolt": "^3.17.0",
+    "dotenv": "^16.4.0"
+  }
+}

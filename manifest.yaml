@@ -1,0 +1,21 @@
+display_information:
+  name: LD Slack Context Feed
+  description: Looks up a customer and registers contexts in LaunchDarkly.
+features:
+  bot_user:
+    display_name: LD Slack Context Feed
+    always_online: true
+  slash_commands:
+    - command: /lookup
+      description: Look up a customer and register contexts in LaunchDarkly
+      usage_hint: "<customer name>"
+      should_escape: false
+oauth_config:
+  scopes:
+    bot:
+      - commands
+      - chat:write
+settings:
+  socket_mode_enabled: true
+  org_deploy_enabled: false
+  token_rotation_enabled: false
